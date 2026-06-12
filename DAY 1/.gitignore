@@ -1,0 +1,49 @@
+# Dependencies
+
+node_modules/
+
+# Build Output
+
+dist/
+build/
+
+# Environment Variables
+
+.env
+.env.local
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript
+
+*.tsbuildinfo
+
+# VS Code
+
+.vscode/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+
+temp/
+tmp/
+
+# PostgreSQL Notes (optional)
+
+# Uncomment if you don't want to push notes
+
+# Notes/
+
+# Keep Important Files
+
+!package.json
+!package-lock.json
+!tsconfig.json
