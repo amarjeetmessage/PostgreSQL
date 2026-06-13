@@ -83,3 +83,16 @@ npx tsc
 
 * Converts `.ts` files into `.js` files
 * Outputs compiled code to the `dist` folder
+
+
+## Step 4: Install
+
+* npm i pg @types/pg
+
+## Step 5: in package.json change this line as 
+
+*    "test": "echo \"Error: no test specified\" && exit 1"
+
+*    to     "dev": "tsc -b && node ./dist/index.js"
+
+* now run -> npm run dev
